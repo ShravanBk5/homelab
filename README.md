@@ -79,11 +79,11 @@ These alerts were visible in the dashboard. Further investigation is required to
 
 Screenshots are included in the `screenshots/` directory.
 
-- Wazuh agent status
-- Windows endpoint overview
-- Wazuh security dashboard
-- Authentication failure events
-- Expanded Event ID 4625 details
+- Wazuh agent status ![Wazuh](https://github.com/ShravanBk5/homelab/blob/main/screenshots/1.%20Agents.png)
+- Windows endpoint overview ![Wazuh](https://github.com/ShravanBk5/homelab/blob/main/screenshots/2.%20Endpoint.png)
+- Wazuh security dashboard ![Wazuh](https://github.com/ShravanBk5/homelab/blob/main/screenshots/3.%20Dashboard.png)
+- Authentication failure events ![Wazuh](https://github.com/ShravanBk5/homelab/blob/main/screenshots/4.%20Events.png)
+- Expanded Event ID 4625 details ![Wazuh](https://github.com/ShravanBk5/homelab/blob/main/screenshots/5.%20Auth%20Event.png)
 - Additional Windows discovery and PowerShell alerts
 
 ## 6. Key Learning Outcomes
